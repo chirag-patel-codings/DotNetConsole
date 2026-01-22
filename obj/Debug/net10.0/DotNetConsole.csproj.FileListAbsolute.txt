@@ -1,0 +1,14 @@
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\bin\Debug\net10.0\DotNetConsole.exe
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\bin\Debug\net10.0\DotNetConsole.deps.json
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\bin\Debug\net10.0\DotNetConsole.runtimeconfig.json
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\bin\Debug\net10.0\DotNetConsole.dll
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\bin\Debug\net10.0\DotNetConsole.pdb
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.GeneratedMSBuildEditorConfig.editorconfig
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.AssemblyInfoInputs.cache
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.AssemblyInfo.cs
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.csproj.CoreCompileInputs.cache
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.dll
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\refint\DotNetConsole.dll
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.pdb
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\DotNetConsole.genruntimeconfig.cache
+E:\Chirag\Learning\TrueCoders\repos\DotNetConsole\obj\Debug\net10.0\ref\DotNetConsole.dll
